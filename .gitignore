@@ -1,0 +1,9 @@
+#entorno virtual de python
+.venv/
+
+#archivos generados por el interprete
+__pycache__/
+*.pyc
+
+#configuracion de pycharm
+.idea/
